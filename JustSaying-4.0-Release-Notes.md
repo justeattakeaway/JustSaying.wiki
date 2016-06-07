@@ -152,6 +152,9 @@ IMessageProcessingStrategy  messageProcessingStrategy = new Throttled(maxConcurr
 Func<int> calcConcurrency = () => someComplexMovingConcurrencyCalc();
 IMessageProcessingStrategy  messageProcessingStrategy = new Throttled(calcConcurrency, monitor);
 ````
+
+### Avoid MaximumThroughput 
+
 The `MaximumThroughput` message processing strategy has been removed as it was not suitable for production use. If you want to do this, an equivalent strategy would be a Throttled message processing strategy with a very large `maxWorkers` value. i.e.
 
 ````csharp

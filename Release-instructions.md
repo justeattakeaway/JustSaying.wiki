@@ -1,3 +1,5 @@
+When you are ready to release JustSaying:
+
 1) Check that the build number is correct at the top of [appveyor.yml](https://github.com/justeat/JustSaying/blob/master/appveyor.yml)  
 2) And the same in [the appveyor settings](https://ci.appveyor.com/project/justeattech/justsaying/settings)  
 3) Make sure that there is green build on master [in appveyor]( https://ci.appveyor.com/project/justeattech/justsaying)  

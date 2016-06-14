@@ -5,4 +5,5 @@ When you are ready to release JustSaying:
 1. Make sure that there is green build on master [in appveyor]( https://ci.appveyor.com/project/justeattech/justsaying)  
 1. On your local machine, use git to make sure that you are on master and up to date with [master](https://github.com/justeat/JustSaying) e.g. `git checkout master; git pull upstream master`  
 1. Open a powershell window  
-1. Run `release.ps1 -version <the version you used in the appveyor.yml>`  When this completes, a build should run on appveyor, which will push to https://www.nuget.org/packages/JustSaying/
+1. Run `release.ps1 -version <the version you used in the appveyor.yml>`, you should use the current patch number +1 (which will match the package version that is about to be built and released to nuget.org) When this completes, a build should run on appveyor, which will push to https://www.nuget.org/packages/JustSaying/
+1. Be sure to head over to https://github.com/justeat/JustSaying/tags to add the artifacts from appveyor and a release not linking to the issues fixed.

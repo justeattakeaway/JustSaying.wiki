@@ -20,6 +20,7 @@
 | Item | Who | Notes |
 | ---- | ---- | ---- |
 | Review Project board | All | |
+| Discuss optional infrastructure and potential impact on JustSaying 7 APIs (if any) | [Stuart ](https://github.com/slang25)| |
 
 ## Action Items
 | Item | Who | Due Date |

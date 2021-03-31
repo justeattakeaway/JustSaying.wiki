@@ -8,6 +8,11 @@
 **Note Taker:** slang25
 
 ## Attendees
+- brainmurphy
+- gkinsman
+- maurofranchi
+- slang25
+- iancooper
 
 ## Previous Action Items
 | Item | Who | Notes |

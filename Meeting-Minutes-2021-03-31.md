@@ -53,3 +53,5 @@ Mauro raised the issue of some messages (e.g. OrderCreated) occasionally exceeds
 | Create GH issue for Contributor Guide | Stu | |
 | Raise discussion point with Lambda guide on large message support | George | |
 | Chase GitBooks for `main` branch sync bug resolution | George | |
+| Add Large Message discussion points to existing GH issue | Stu | |
+

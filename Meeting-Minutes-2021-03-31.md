@@ -22,7 +22,7 @@
 | What else can we do before V7? Release notes? Wiki updates? Docs? Training? | Brian | Discussed in items listed below. |
 | AOB | All | |
 | Should v7 of JustSaying include the infrastructureless changes? | All | Consensus was yes, let's get it in to minimize churn for early adopters. |
-| JustSayingStack - Do we need a v7 update att all? | All | Consensus; Lets proceed with the aim to not require a v7 JustSayingStack, and look to offer guidance & migration instead. |
+| JustSayingStack - Do we need a v7 update at all? | All | Consensus; Lets proceed with the aim to not require a v7 JustSayingStack, and look to offer guidance & migration instead. |
 | GitBooks Documentation | George | Demo provided by George, very cool! George has filed a bug report with GitBooks about an issue with it not syncing to our `main` branch, they are working on a fix. |
 | README | All | Docs have been removed from README and it's now a bit bare, we could now use a "brochure style" section of the README to clearly present what JustSaying is about to anyone landing on the repo for the first time. |
 | LocalStacks Docs | All | Agreed we could us a page within the GitBooks docs on how to get going with LocalStacks for local development |

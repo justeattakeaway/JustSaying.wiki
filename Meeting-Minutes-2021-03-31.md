@@ -35,7 +35,7 @@
 
 ## Publishing Large Messages (#889)
 Mauro raised the issue of some messages (e.g. OrderCreated) occasionally exceeds the max payload of SQS (256KB). We discussed how this would fit into JustSaying:
-- There is an official Java "extended client" provided by AWS, let's look there for inspiration (It uses S3 and message attributes).
+- There is an [official Java](https://github.com/awslabs/amazon-sqs-java-extended-client-lib/blob/master/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java#L68) "extended client" provided by AWS, let's look there for inspiration (It uses S3 and message attributes).
 - Nimbus do this: https://github.com/NimbusAPI/Nimbus/wiki/Large-Message-Support
 - There are multiple approaches;
     - Store (i.e. S3) and pass a pointer

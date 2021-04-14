@@ -18,7 +18,7 @@
 | Create GH issue for "brochure style" README section | Stu | |
 | Create GH issue for Contributor Guide | Stu | |
 | Raise discussion point with Lambda guide on large message support | George | |
-| Chase GitBooks for `main` branch sync bug resolution | George | |
+| Chase GitBooks for `main` branch sync bug resolution | George | Done |
 | Add Large Message discussion points to existing GH issue | Stu | |
 
 ## Agenda Items

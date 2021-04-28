@@ -5,17 +5,22 @@
 
 **Meeting Purpose:** Regular catch-up
 
-**Note Taker:** 
+**Note Taker:** slang25
 
 ## Attendees
-- 
+- brainmurphy
+- gkinsman
+- maurofranchi
+- slang25
+- iancooper
+- adammorr
 
 ## Previous Action Items
 | Item | Who | Notes |
 | ---- | ---- | ---- |
 | Create issue/s to track future improvements | Brian | In progress ⌨ |
 | Enable GitHub Discussion and put a message on Gitter | Brian & Stu | Done |
-| Create GH issue for "brochure style" README section | Stu | |
+| Create GH issue for "brochure style" README section | Stu | Done |
 | Create GH issue for Contributor Guide | Stu | |
 | Raise discussion point with Lambda guide on large message support | George | |
 | Chase GitBooks for `main` branch sync bug resolution | George | Done |

@@ -29,5 +29,5 @@
 
 ## Action Items
 | Item | Who | Due Date |
-| Discuss "Subject Deprecation: | | |
 | ---- | ---- | ---- |
+| Discuss "Subject Deprecation: https://github.com/justeat/JustSaying/discussions/916 | -- | -- |

@@ -30,4 +30,4 @@
 ## Action Items
 | Item | Who | Due Date |
 | ---- | ---- | ---- |
-| Discuss "Subject Deprecation: https://github.com/justeat/JustSaying/discussions/916 | -- | -- |
+| Discuss "Subject Deprecation: https://github.com/justeat/JustSaying/discussions/916 | All | |

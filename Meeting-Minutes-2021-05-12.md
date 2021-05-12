@@ -29,4 +29,5 @@
 
 ## Action Items
 | Item | Who | Due Date |
+| Discuss "Subject Deprecation: | | |
 | ---- | ---- | ---- |

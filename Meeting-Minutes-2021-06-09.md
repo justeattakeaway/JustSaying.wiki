@@ -25,10 +25,9 @@
 
 | Item                                                                                | Who       | Notes        |
 | ----------------------------------------------------------------------------------- | --------- | ------------ |
-| Large message working group.                                                        | Brian     | Consumer/publisher working with JS6. Tests ensure message delivery is successful and round-trip is under 100ms, Avg 75ms.   |
-| Update on the "optional infrastructure" work.                                       | Stu/Brian |              |
+| Large message working group.                                                        | Brian     | Consumer/publisher working with JS6. Tests ensure message delivery is successful and round-trip is under 100ms, Avg 75ms.  |
+| Update on the "optional infrastructure" work.                                       | Stu/Brian |  Upgrading to JS7 and making it work in ref arch is still unknown, exploratory work yet to do.            |
 | What else can we do before V7? Release notes? Wiki updates? Docs? Training?         | Brian     | -            |
-| Discuss "Subject Deprecation: https://github.com/justeat/JustSaying/discussions/916 | All       |              |
 | AOB                                                                                 | All       | Notes below. |
 
 ## Serializers
@@ -48,3 +47,4 @@
 
 | Item | Who | Due Date |
 | ---- | --- | -------- |
+| Ask Luke if Subject is used by the data ingestion pipeline | George | |

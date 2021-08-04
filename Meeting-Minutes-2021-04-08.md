@@ -1,13 +1,16 @@
 ## Meeting Information
 
-**Meeting Date:** 2021-04-08
+**Meeting Date:** 2021-21-07
 
 **Meeting Purpose:** Regular catch-up
 
 **Note Taker:** gkinsman
 
 ## Attendees
-
+George Kinsman
+Stuart Lang
+Brian Murphy
+Tim van Wijk
 
 ## Previous action items
 
@@ -24,5 +27,9 @@
 | Check status of ref-arch JS upgrade path                                            | Tim       |              |
 | Can we host an app in a non-production environment that listens to production data? | George    |              |
 
+- Meeting on ref-arch interaction with non-refarch happened on Friday
+    ○ Need to flesh out upgrade path for using JustSaying in ref-arch
+- Can we host an app in a non-production environment that listens to production data?
+    ○ The message we use should not have any sensitive info in it
 
 

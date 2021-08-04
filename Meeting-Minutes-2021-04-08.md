@@ -7,10 +7,10 @@
 **Note Taker:** gkinsman
 
 ## Attendees
-George Kinsman
-Stuart Lang
-Brian Murphy
-Tim van Wijk
+- George Kinsman
+- Stuart Lang
+- Brian Murphy
+- Tim van Wijk
 
 ## Previous action items
 

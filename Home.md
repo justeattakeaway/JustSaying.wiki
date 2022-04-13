@@ -1,6 +1,6 @@
 JustSaying is a lightweight message bus implementation for building loosely-coupled applications using .NET and AWS Services (SNS and SQS).
 
-For contribution please visit our [Contributing Guidelines](https://github.com/justeat/JustSaying/blob/main/.github/CONTRIBUTING.md)
+For contributions please visit our [Contributing Guidelines](https://github.com/justeat/JustSaying/blob/main/.github/CONTRIBUTING.md).
 
 ## Getting hold of us
 
